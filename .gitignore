@@ -1,0 +1,2 @@
+# ignore all simulink cache files
+*.slxc
